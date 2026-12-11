@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema Oscuro de la aplicación (Material 3 Dark Espresso) -->
+    <style name="Base.Theme.Librix" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cafe_principal</item>
+        <item name="colorOnPrimary">#2C1B14</item>
+        <item name="colorPrimaryContainer">#442E25</item>
+        <item name="colorOnPrimaryContainer">#F4E8E1</item>
+        <item name="colorSecondary">@color/cafe_medio</item>
+        <item name="colorOnSecondary">#1C120E</item>
+        <item name="colorSecondaryContainer">#36251E</item>
+        <item name="colorOnSecondaryContainer">#F6F1EC</item>
+        <item name="android:colorBackground">@color/crema</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/cafe_oscuro</item>
+        <item name="colorSurfaceVariant">#2A1F1B</item>
+        <item name="colorOnSurfaceVariant">#D0B7A8</item>
+        <item name="colorOutline">@color/cafe_medio</item>
+    </style>
+
+    <style name="Theme.Librix" parent="Base.Theme.Librix" />
+</resources>

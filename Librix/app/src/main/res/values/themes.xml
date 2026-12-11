@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la aplicación: Tema Claro (Material 3 DayNight) -->
+    <style name="Base.Theme.Librix" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cafe_principal</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/beige_calido</item>
+        <item name="colorOnPrimaryContainer">@color/cafe_oscuro</item>
+        <item name="colorSecondary">@color/cafe_medio</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/beige_calido</item>
+        <item name="colorOnSecondaryContainer">@color/cafe_oscuro</item>
+        <item name="android:colorBackground">@color/crema</item>
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/cafe_oscuro</item>
+        <item name="colorOutline">@color/cafe_medio</item>
+    </style>
+
+    <style name="Theme.Librix" parent="Base.Theme.Librix" />
+</resources>

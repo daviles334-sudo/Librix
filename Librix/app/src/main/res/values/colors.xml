@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cafe_oscuro">#2C1B14</color>
+    <color name="cafe_principal">#5A3D33</color>
+    <color name="cafe_medio">#8A6A5A</color>
+    <color name="beige_calido">#C8B2A3</color>
+    <color name="crema">#F6F1EC</color>
+    <color name="input_background">#FFFFFFFF</color>
+    <color name="input_stroke">#8A6A5A</color>
+</resources>
